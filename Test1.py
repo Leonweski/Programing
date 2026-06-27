@@ -1,5 +1,5 @@
-x = " Hello " 
-c = " "
-b = "World"
+greeting = "Hello"
+space = " "
+name = "World"
 
-print(x.strip()+c+b)
+print(greeting + space + name)
